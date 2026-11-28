@@ -79,7 +79,7 @@ function mix(t) { // white -> rust
 // ---------- banner: the core problem ----------
 s.addText([
   ...runs('Robust design game:   ', { fontFace: F, fontSize: 13, bold: true, color: RUST }),
-  ...runs('max_{x}  min_{δ∈Δ}  ρ(x, δ)   subject to a TCAD budget  Σ n_{ℓ}c_{ℓ} ≤ B', { fontFace: F, fontSize: 13, color: INK }),
+  ...runs('max_{x}  min_{δ∈Δ}  ρ(x, δ)   subject to a budget of  n ≤ N  TCAD runs', { fontFace: F, fontSize: 13, color: INK }),
   ...runs('      designer maximises over designs x;  challenger minimises over uncertainties δ', { fontFace: F, fontSize: 11.5, italic: true, color: MUTE }),
 ], { x: 0.08, y: 0.07, w: SW - 0.16, h: 0.38, align: 'center', valign: 'middle', margin: 0, objectName: 'banner' });
 
@@ -89,7 +89,7 @@ const X1 = 0.075, X2 = X1 + W1 + G, X3 = X2 + W2 + G;
 // ---------- WP1 ----------
 { const px = X1, py = PY, PW = W1;
   panel(px, py, PW, PH, 1, 'Physics and\ndata engine', 'WP1 · M1–4',
-    'Automate 2D/3D TCAD and calibrate it\nto measured data → uncertainty set Δ');
+    'Automate 2D TCAD and calibrate it\nto measured data → uncertainty set Δ');
   T('Automated Silvaco ATLAS (team TCAD)', px, py + 0.76, PW, 0.24, { size: 12, color: MUTE, align: 'center' });
   img('cen_device', px + 0.15, py + 1.04, 3.45, 3.45 / 3.68);
   const ox = px + 0.5, oy = py + 2.95, w = 1.7, h = 0.72;
@@ -168,8 +168,8 @@ const X1 = 0.075, X2 = X1 + W1 + G, X3 = X2 + W2 + G;
   panel(px, py, PW, PH, 3, 'Explain, validate\nand deliver', 'WP3 · M8–12',
     'Turn the surrogate into design rules, validate\nblind and on test diodes, release the toolkit');
   const items = [
-    ['SHAP + symbolic regression → rules', PINK, RUST, 'bars'],
-    ['Blind 3D TCAD validation', PINK, RUST],
+    ['SHAP + field attribution → rules', PINK, RUST, 'bars'],
+    ['Blind fine-mesh TCAD validation', PINK, RUST],
     ['Si test diodes (HWU cleanroom)', GRNF, GRN],
     ['Open toolkit + GeSPAD-Bench data', GRYF, AX],
     ['Impact: fab roadmap, quantum networks', PINK, RUST],
